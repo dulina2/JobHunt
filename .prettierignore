@@ -1,0 +1,7 @@
+dist/
+server/dist/
+node_modules/
+coverage/
+*.sql
+bun.lock
+package-lock.json

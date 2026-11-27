@@ -1,0 +1,6 @@
+{
+  "name": "JobHunt",
+  "description": "Production-grade job search, map discovery, and application tracking platform built with Vue 3, Express, MySQL 8, and Elasticsearch 8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
